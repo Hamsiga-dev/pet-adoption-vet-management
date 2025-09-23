@@ -356,7 +356,7 @@ export default function ManageAdoptions() {
                   </div>
 
                   <div className="grid grid-cols-2 gap-3 text-xs">
-                    <InfoChip label="Adoption Date" value={formatDate(req.createdAt)} />
+                    <InfoChip label="Requested Date" value={formatDate(req.createdAt)} />
                     <InfoChip label="Last Updated" value={formatDate(req.updatedAt)} />
                   </div>
 
