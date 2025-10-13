@@ -327,7 +327,7 @@ export default function MedicalRecordView() {
         if (!ignore) {
           setRecord(recordResponse.data);
           // Fetch pet details by petId in the medical record
-          const petResponse = await api.get(`/pets/${recordResponse.data.pet._id}`);
+          const petResponse = await api.get(`/vetPets/${recordResponse.data.pet._id}`);
           setPet(petResponse.data);
         }
       } catch (error) {

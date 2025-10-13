@@ -6,7 +6,8 @@ import cookieParser from 'cookie-parser'; // Import cookie-parser
 
 import authRoutes from './routes/authRoutes.js';
 import adoptionRoutes from './routes/adoptionRoutes.js';
-import petRoutes from "./routes/petRoutes.js";
+import adoptPetRoutes from "./routes/adoptPetRoutes.js";
+import vetPetRoutes from "./routes/vetPetRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
 import medicalReportRoutes from './routes/medicalReportRoutes.js';
 
@@ -24,7 +25,8 @@ app.use(cookieParser()); // Use cookie-parser middleware
 // Routes
 app.use('/api/auth', authRoutes);
 app.use('/api/adoptions', adoptionRoutes);
-app.use("/api/pets", petRoutes);
+app.use("/api/adoptPets", adoptPetRoutes);
+app.use("/api/vetPets", vetPetRoutes);
 app.use("/api/users", userRoutes);
 app.use('/api/medicalReports', medicalReportRoutes);
 

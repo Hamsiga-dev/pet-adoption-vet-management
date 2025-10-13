@@ -1,5 +1,5 @@
 import VetMedicalReport from '../models/VetMedicalReport.js';
-import Pet from '../models/Pet.js';
+import Pet from '../models/VetPet.js';
 import User from '../models/User.js';
 
 // Create a new medical report
@@ -136,7 +136,6 @@ export const getMedicalReportById = async (req, res) => {
   }
 };
 
-// Get all medical reports for a specific veterinary doctor
 export const getMedicalReportsByVet = async (req, res) => {
   const { vetDoctorId } = req.params;
 
@@ -157,5 +156,4 @@ export const getMedicalReportsByVet = async (req, res) => {
     res.status(500).json({ message: 'Server Error' });
   }
 };
-
 

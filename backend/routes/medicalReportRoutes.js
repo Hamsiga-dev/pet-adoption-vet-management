@@ -24,4 +24,5 @@ router.get('/:reportId', getMedicalReportById);
 // Route to get all medical reports for a specific veterinary doctor
 router.get('/vet/:vetDoctorId', getMedicalReportsByVet);
 
+
 export default router;

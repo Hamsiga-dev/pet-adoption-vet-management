@@ -7,7 +7,7 @@ const vetMedicalReportSchema = mongoose.Schema(
     visitType: { type: String, required: true, enum: ['General Checkup', 'Vaccination', 'Illness', 'Injury', 'Surgery', 'Follow-up'] },
     
     // Reference to Pet model
-    pet: { type: mongoose.Schema.Types.ObjectId, ref: 'Pet', required: true },
+    pet: { type: mongoose.Schema.Types.ObjectId, ref: 'VetPet', required: true },
     
     // Reference to User (Vet Doctor) model
     vetDoctor: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },

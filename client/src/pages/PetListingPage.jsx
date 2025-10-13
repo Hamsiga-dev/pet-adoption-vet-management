@@ -126,6 +126,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 
+
 const PetListingPage = () => {
   const [pets, setPets] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -136,7 +137,7 @@ const PetListingPage = () => {
   useEffect(() => {
     const fetchPets = async () => {
       try {
-        const response = await api.get("/pets");
+        const response = await api.get("/adoptPets");
         setPets(response.data);
       } catch (error) {
         console.error("Error fetching pets:", error);
@@ -312,14 +313,19 @@ const PetListingPage = () => {
           ) : (
             <>
               {/* Grid Header */}
-              <div className="flex justify-between items-center mb-8">
-                <h2 className="text-2xl font-bold text-gray-800">
-                  Available Pets
-                </h2>
-                <div className="text-sm text-gray-600">
-                  Sorted by {sortBy === "newest" ? "newest" : sortBy === "name" ? "name" : "age"}
-                </div>
-              </div>
+              {/* Grid Header */}
+<div className="flex justify-between items-center mb-8">
+  <h2 className="text-2xl font-bold text-gray-800">
+    Available Pets
+  </h2>
+
+  <div className="flex items-center gap-4">
+    <div className="text-sm text-gray-600">
+      Sorted by {sortBy === "newest" ? "newest" : sortBy === "name" ? "name" : "age"}
+    </div>
+  </div>
+</div>
+
 
               {/* Pets Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">

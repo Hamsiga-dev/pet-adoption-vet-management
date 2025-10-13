@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 const adoptionSchema = mongoose.Schema(
   {
     adopter: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
-    pet: { type: mongoose.Schema.Types.ObjectId, ref: "Pet", required: true },
+    pet: { type: mongoose.Schema.Types.ObjectId, ref: "AdoptPet", required: true },
     reasonForAdoption: { type: String, required: true },
     carePlan: { type: String, required: true },
     adopterPhone: { type: String, required: true },

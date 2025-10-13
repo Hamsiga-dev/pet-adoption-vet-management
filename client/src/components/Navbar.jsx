@@ -86,7 +86,7 @@ export default function Navbar() {
 
   const links = [
     { label: "Home", href: "/" },
-    { label: "Pets", href: "/dashboard" },
+    { label: "Pets", href: "/adoptPets" },
     { label: "About", href: "#about" },
     { label: "Contact Us", href: "#contact" },
   ];

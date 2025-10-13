@@ -177,7 +177,7 @@ export default function MedicalRecordCreate() {
     const fetchPets = async () => {
       if (currentVet) {
         try {
-          const response = await api.get(`/pets`);
+          const response = await api.get(`/vetPets`);
           setAllPets(response.data);
         } catch (error) {
           console.error("Error fetching pets:", error);

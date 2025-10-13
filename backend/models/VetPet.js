@@ -18,4 +18,4 @@ const petSchema = mongoose.Schema(
   { timestamps: true }
 );
 
-export default mongoose.model("Pet", petSchema);
+export default mongoose.model("VetPet", petSchema);

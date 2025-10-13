@@ -13,6 +13,16 @@ import LoginPage from './pages/LoginPage';
 import SignUpPage from './pages/SignUpPage';
 import AddAdoptionRequest from './pages/AddAdoptionRequest';
 import PetListingPage from './pages/PetListingPage';
+import AddPet from "./pages/AddPet";
+import MyAdoptedPets from "./pages/MyAdoptedPets";
+import AdoptPetDetails from "./pages/AdoptPetDetails";
+import EditAdoptPet from "./pages/EditAdoptPet";
+import AdoptionRequestsByPet from "./pages/AdoptionRequestsByPet";
+import AdoptionRequestDetails from "./pages/AdoptionRequestDetails";
+import AddVetPetPage from "./pages/AddVetPetPage";
+import VetPatientsPage from "./pages/VetPatientsPage";
+import VetPetDetailsPage from "./pages/VetPetDetailsPage";
+import EditVetPetPage from "./pages/EditVetPetPage";
 
 function App() {
 
@@ -27,6 +37,10 @@ function App() {
         <Route path="/medical-records/view/:recordId" element={<MedicalRecordView />} />
         <Route path="/medical-records/edit/:recordId" element={<MedicalRecordEdit />} />
         <Route path="/medical-records/new" element={<MedicalRecordCreate />} />
+        <Route path="/addVetPet" element={<AddVetPetPage />} />
+        <Route path="/myvetPets" element={<VetPatientsPage />} />
+        <Route path="/pet-details/:petId" element={<VetPetDetailsPage />} />
+        <Route path="/editVetPet/:petId" element={<EditVetPetPage />} />
 
         {/*adoption routes */}
         <Route path="/adoptions" element={<ManageAdoptions />} />
@@ -51,9 +65,26 @@ function App() {
           element={<AddAdoptionRequest />} 
         />
         <Route 
-          path="/dashboard" 
+          path="/adoptPets" 
           element={<PetListingPage />} 
         />
+
+         <Route 
+          path="/addAdoptPet" 
+          element={<AddPet />} 
+        />
+        <Route 
+          path="/myAdoptedPets" 
+          element={<MyAdoptedPets />} 
+        />
+
+        <Route path="/adoptPet/:id" element={<AdoptPetDetails />} />
+        <Route path="/editAdoptPet/:id" element={<EditAdoptPet />} />
+
+        <Route path="/adoptions/pet/:petId" element={<AdoptionRequestsByPet />} />
+
+        <Route path="/adoptions/view/:requestId" element={<AdoptionRequestDetails />} />
+
       </Routes>
     </Router>
     </>
