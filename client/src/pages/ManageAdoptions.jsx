@@ -375,13 +375,13 @@ export default function ManageAdoptions() {
                             </p>
                           )}
                         </div>
-                        <button
+                        {/* <button
                           onClick={() => navigator.clipboard?.writeText(id)}
                           className="shrink-0 text-[11px] font-mono text-emerald-700/70 px-2 py-1 border border-emerald-200 rounded-md hover:bg-emerald-50"
                           title="Copy Request ID"
                         >
                           {id}
-                        </button>
+                        </button> */}
                       </div>
 
                       <div className="grid grid-cols-2 gap-3 text-xs">
